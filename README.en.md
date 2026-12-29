@@ -60,6 +60,11 @@ its own to install the whole system in, so you would supply the missing parts yo
 | [Space admin spec](docs/en/space-admin-spec.md) | What to build in the Muse Space |
 | [Paper library example](docs/en/exam-library-example.md) | Format of the paper list, with fictional entries |
 
+## License
+
+[MIT](LICENSE). You may use, change, share and sell it, as long as you keep the copyright notice.
+It comes with no warranty. The ChenYuluoyan handwriting font is not included and has its own license.
+
 ---
 
 # Full specification for Muse (or another AI agent)
